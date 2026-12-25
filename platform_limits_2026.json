@@ -1,0 +1,44 @@
+{
+  "updated": "2026-12",
+  "limits": {
+    "x_post_standard": {
+      "chars": 280,
+      "count_mode": "weighted_grapheme",
+      "url_len": 23
+    },
+    "bluesky_post": {
+      "chars": 300,
+      "count_mode": "grapheme"
+    },
+    "threads_post": {
+      "chars": 500,
+      "count_mode": "unicode_scalar"
+    },
+    "linkedin_post": {
+      "chars": 3000,
+      "fold_preview": 210
+    },
+    "meta_title_seo": {
+      "chars": 60,
+      "pixels_approx": 580
+    },
+    "meta_description_seo": {
+      "chars": 155,
+      "pixels_approx": 920
+    },
+    "sms_gsm7_single": {
+      "chars": 160,
+      "concat_segment": 153
+    },
+    "sms_ucs2_emoji_single": {
+      "chars": 70,
+      "concat_segment": 67
+    },
+    "pinterest_pin_title": {
+      "chars": 100
+    },
+    "pinterest_pin_description": {
+      "chars": 500
+    }
+  }
+}
